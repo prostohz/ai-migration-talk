@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 298" color="#922741" font-size="27" text-anchor="middle" role="img" aria-label="Файл C использует A. Файл D использует B. C и D зависят друг от друга. Файл E использует C и D.">
+  <defs>
+    <marker id="file-arrow" viewBox="0 0 8 8" markerWidth="4.5" markerHeight="4.5" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor" />
+    </marker>
+  </defs>
+  <rect x="32" y="96" width="300" height="106" rx="20" fill="none" stroke="var(--group-outline, none)" stroke-width="2" stroke-dasharray="7 6" />
+  <g stroke="currentColor" stroke-width="3" fill="none" marker-end="url(#file-arrow)">
+    <path d="M88 180V229" />
+    <path d="M276 180V229" />
+    <path d="M154 52L88 94V118" />
+    <path d="M210 52L276 94V118" />
+    <path d="M115 133Q182 96 249 133" />
+    <path d="M249 165Q182 202 115 165" />
+  </g>
+  <g stroke="currentColor" stroke-width="3" fill="var(--paper, #fbf9f4)">
+    <circle cx="182" cy="38" r="30" />
+    <circle cx="88" cy="149" r="30" />
+    <circle cx="276" cy="149" r="30" />
+    <circle cx="88" cy="260" r="30" />
+    <circle cx="276" cy="260" r="30" />
+  </g>
+  <g fill="var(--heading, #17253b)">
+    <text x="182" y="47">E</text>
+    <text x="88" y="158">C</text>
+    <text x="276" y="158">D</text>
+    <text x="88" y="269">A</text>
+    <text x="276" y="269">B</text>
+  </g>
+</svg>

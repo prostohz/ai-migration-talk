@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 208" color="#922741" text-anchor="middle" role="img" aria-label="Контракт проходит проверку типов и независимое AI-ревью. Оркестратор возвращает ошибки типов и замечания ревьюера проектировщику. После исправлений проверки повторяются.">
+  <defs>
+    <marker id="agreement-arrow" viewBox="0 0 8 8" markerWidth="4.5" markerHeight="4.5" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor" />
+    </marker>
+  </defs>
+  <g stroke="currentColor" fill="none" stroke-width="3">
+    <g marker-end="url(#agreement-arrow)">
+      <path d="M188 70H226" />
+      <path d="M418 70H456" />
+      <path d="M604 70H642" />
+      <path d="M531 112V176Q531 188 519 188H107Q95 188 95 176V113" />
+    </g>
+    <path d="M323 112V188" />
+    <g fill="var(--paper, #fbf9f4)">
+      <rect x="2" y="28" width="185" height="84" />
+      <rect x="228" y="28" width="189" height="84" />
+      <rect x="458" y="28" width="145" height="84" />
+      <rect x="644" y="28" width="222" height="84" fill="currentColor" />
+    </g>
+  </g>
+  <g font-size="21" fill="var(--heading, #17253b)">
+    <text x="95" y="77">Проектировщик</text>
+    <text x="323" y="77">Проверка типов</text>
+    <text x="531" y="77">AI-ревью</text>
+    <text x="755" y="77" fill="var(--paper, #fbf9f4)">Контракт одобрен</text>
+  </g>
+  <g font-size="20" fill="currentColor" text-anchor="end">
+    <text x="307" y="157">Ошибки типов</text>
+    <text x="515" y="157">Замечания</text>
+  </g>
+</svg>

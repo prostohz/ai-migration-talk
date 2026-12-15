@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 174" role="img" aria-label="Грузовик с кодом едет по мосту от JavaScript к TypeScript.">
+  <defs>
+    <g id="bridge-span" fill="none" stroke="currentColor">
+      <path d="M0 116H434" stroke-width="5" />
+      <path d="M0 124H434" stroke-width="2" />
+      <path d="M105 115Q171 104 246 12Q340 94 434 94" stroke-width="3.5"/>
+      <path d="M146 101V116M166 89V116M186 74V116M206 56V116M226 35V116M266 28V116M286 43V116M306 56V116M326 67V116M346 76V116M366 83V116" stroke-width="1.8" />
+      <path d="M237 115L241 6H251L255 115M237 124V151H255V124" stroke-width="3" fill="var(--paper, #fbf9f4)" />
+      <path d="M239 17H253M239 25H253M236 88H256M236 100H256" stroke-width="3"/>
+      <path d="M232 150H260V156H232Z" fill="currentColor" />
+      <path d="M159 157H190M199 157H287M299 157H351M365 157H374M220 168H266M277 168H305M150 168H179" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+  </defs>
+  <g font-family="var(--sans, sans-serif)" font-size="58" font-weight="800" letter-spacing="-2">
+    <text x="0" y="101" fill="#17253b">JS</text>
+    <text x="866" y="101" text-anchor="end" fill="#922741">TS</text>
+  </g>
+  <use href="#bridge-span" color="#17253b" />
+  <use href="#bridge-span" color="#922741" transform="translate(868) scale(-1 1)" />
+  <g class="bridge-truck" transform="translate(379 61)">
+    <path d="M0 0H73V11H94L107 29V42H0Z" fill="var(--paper, #fbf9f4)" stroke="var(--paper, #fbf9f4)" stroke-width="4" />
+    <path d="M0 0H73V42H0ZM78 11H94L107 29V42H78Z" fill="#922741" />
+    <path d="M82 15H92L101 28H82Z" fill="var(--paper, #fbf9f4)" />
+    <path d="M0 46H108" stroke="#17253b" stroke-width="4" />
+    <path d="M26 13L17 21L26 29M41 9L33 33M48 13L57 21L48 29" fill="none" stroke="#fbf9f4" stroke-width="3.5" />
+    <g fill="#fbf9f4" stroke="#17253b" stroke-width="5">
+      <circle cx="14" cy="47" r="5" /><circle cx="31" cy="47" r="5" /><circle cx="91" cy="47" r="5" />
+    </g>
+  </g>
+</svg>

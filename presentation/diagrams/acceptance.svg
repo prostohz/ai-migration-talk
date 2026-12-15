@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 208" color="#922741" text-anchor="middle" role="img" aria-label="Принимаем реализацию батча, если код прошёл проверку типов и тесты, а ревьюер его одобрил. Ошибки и замечания возвращаем исполнителю.">
+  <defs>
+    <marker id="acceptance-arrow" viewBox="0 0 8 8" markerWidth="4.5" markerHeight="4.5" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor" />
+    </marker>
+  </defs>
+  <g stroke="currentColor" fill="none" stroke-width="3">
+    <g marker-end="url(#acceptance-arrow)">
+      <path d="M180 70H229" />
+      <path d="M409 70H458" />
+      <path d="M638 70H687" />
+      <path d="M548 112V176Q548 188 536 188H103Q91 188 91 176V113" />
+    </g>
+    <path d="M320 112V188" />
+    <g fill="var(--paper, #fbf9f4)">
+      <rect x="2" y="28" width="177" height="84" />
+      <rect x="231" y="28" width="177" height="84" />
+      <rect x="460" y="28" width="177" height="84" />
+      <rect x="689" y="28" width="177" height="84" fill="currentColor" />
+    </g>
+  </g>
+  <g font-size="21" fill="var(--heading, #17253b)">
+    <text x="91" y="77">Исполнитель</text>
+    <text x="320" y="77">Типы и тесты</text>
+    <text x="548" y="77">AI-ревью</text>
+    <text x="777" y="77" fill="var(--paper, #fbf9f4)">Батч принят</text>
+  </g>
+  <g font-size="20" fill="currentColor" text-anchor="end">
+    <text x="304" y="157">Ошибки</text>
+    <text x="532" y="157">Замечания</text>
+  </g>
+</svg>

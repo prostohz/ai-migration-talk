@@ -1,0 +1,28 @@
+{
+  "id": "axios",
+  "name": "Axios",
+  "repository": "https://github.com/axios/axios.git",
+  "commit": "aa54a5e1e0e50cd1a2561b854ae5490ff589d065",
+  "sourceDir": "source",
+  "targetDir": "target",
+  "include": ["index.js", "lib/**/*.js"],
+  "maxLines": 2000,
+  "typePackages": ["@types/follow-redirects@1.14.4", "@types/proxy-from-env@1.0.4"],
+  "setup": [
+    ["npm", "ci", "--include=dev", "--no-audit", "--no-fund"],
+    [
+      "npm",
+      "exec",
+      "--",
+      "playwright",
+      "install",
+      "chromium",
+      "firefox",
+      "webkit"
+    ]
+  ],
+  "batchTest": ["node", "node_modules/vitest/vitest.mjs", "run", "--project", "unit", "tests/unit/syntaxCompat.test.js", "tests/unit/api.test.js", "tests/unit/axios.test.js"],
+  "test": ["node", "node_modules/vitest/vitest.mjs", "run"],
+  "compareTests": "vitest",
+  "build": ["npm", "run", "build"]
+}

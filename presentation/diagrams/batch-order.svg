@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 218" color="#922741" font-size="26" text-anchor="middle" role="img" aria-label="Контракты батчей 1 и 2 проектируем параллельно. После одобрения обоих контрактов проектируем контракт батча 3, после его одобрения переходим к батчу 4.">
+  <defs>
+    <marker id="batch-order-arrow" viewBox="0 0 8 8" markerWidth="4.5" markerHeight="4.5" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="113" y="27" fill="currentColor" font-size="23">Параллельно</text>
+  <g fill="none" stroke="currentColor" stroke-width="3" marker-end="url(#batch-order-arrow)">
+    <path d="M225 78H274L326 111"/>
+    <path d="M225 174H274L326 141"/>
+    <path d="M545 126H648"/>
+  </g>
+  <g stroke="currentColor" stroke-width="3" fill="var(--paper, #fbf9f4)">
+    <rect x="2" y="44" width="222" height="68" fill="currentColor"/>
+    <rect x="2" y="140" width="222" height="68" fill="currentColor"/>
+    <rect x="328" y="92" width="216" height="68"/>
+    <rect x="650" y="92" width="216" height="68"/>
+  </g>
+  <g fill="var(--paper, #fbf9f4)">
+    <text x="113" y="87">Батч 1</text>
+    <text x="113" y="183">Батч 2</text>
+  </g>
+  <g fill="var(--heading, #17253b)">
+    <text x="436" y="135">Батч 3</text>
+    <text x="758" y="135">Батч 4</text>
+  </g>
+</svg>

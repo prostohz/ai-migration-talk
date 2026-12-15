@@ -1,0 +1,7 @@
+node_modules/
+cases/
+presentation/
+dist/
+coverage/
+.work/
+package-lock.json

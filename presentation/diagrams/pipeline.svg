@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 218" color="#922741" text-anchor="middle" font-size="22" role="img" aria-label="Сначала строим граф зависимостей файлов и формируем батчи. В первом проходе проектируем и согласуем контракты. Во втором переносим реализацию.">
+  <defs>
+    <marker id="pipeline-arrow" viewBox="0 0 8 8" markerWidth="4.5" markerHeight="4.5" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor" />
+    </marker>
+  </defs>
+  <g fill="currentColor" font-size="24">
+    <text x="132" y="47">Планирование</text>
+    <text x="434" y="47">Первый проход</text>
+    <text x="736" y="47">Второй проход</text>
+  </g>
+  <path d="M2 69H262M304 69H564M606 69H866" fill="none" stroke="var(--rule, #d7d2c9)" stroke-width="2"/>
+  <g fill="none" stroke="currentColor" stroke-width="3" marker-end="url(#pipeline-arrow)">
+    <path d="M263 143H302"/>
+    <path d="M565 143H604"/>
+  </g>
+  <g fill="var(--paper, #fbf9f4)" stroke="currentColor" stroke-width="3">
+    <rect x="2" y="95" width="260" height="96"/>
+    <rect x="304" y="95" width="260" height="96"/>
+    <rect x="606" y="95" width="260" height="96" fill="currentColor"/>
+  </g>
+  <g fill="var(--heading, #17253b)" font-size="21">
+    <text x="132" y="137">Строим граф<tspan x="132" dy="27">и делим код на батчи</tspan></text>
+    <text x="434" y="137">Согласуем<tspan x="434" dy="27">контракты</tspan></text>
+    <text x="736" y="137" fill="var(--paper, #fbf9f4)">Переносим<tspan x="736" dy="27">реализацию</tspan></text>
+  </g>
+</svg>
