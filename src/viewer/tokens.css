@@ -1,0 +1,21 @@
+:root {
+  --paper: oklch(97.8% 0.008 253);
+  --surface: oklch(99.5% 0.002 253);
+  --ink: oklch(23% 0.032 258);
+  --muted: oklch(45% 0.03 258);
+  --line: oklch(90% 0.019 252);
+  --accent: oklch(53% 0.2 258);
+  --accent-ink: oklch(43% 0.18 258);
+  --accent-pale: oklch(95% 0.027 256);
+  --accent-line: oklch(86% 0.061 256);
+  --code-bg: oklch(25% 0.039 261);
+  --code-ink: oklch(97% 0.009 253);
+  --code-muted: oklch(79% 0.03 255);
+  --code-accent: oklch(83% 0.088 255);
+  --code-line: oklch(36% 0.035 258);
+  --code-hover: oklch(32% 0.048 260);
+  --font-display:
+    "Space Grotesk Variable", "Inter Variable", system-ui, sans-serif;
+  --font-body: "Inter Variable", system-ui, sans-serif;
+  --font-code: "JetBrains Mono Variable", ui-monospace, monospace;
+}

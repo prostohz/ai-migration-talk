@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 298" color="#922741" font-size="24" text-anchor="middle" role="img" aria-label="Батч 3 зависит от батчей 1 и 2. Батч 4 зависит от батча 3.">
+  <defs>
+    <marker id="batch-arrow" viewBox="0 0 8 8" markerWidth="4.5" markerHeight="4.5" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor" />
+    </marker>
+  </defs>
+  <g stroke="currentColor" stroke-width="var(--arrow-width, 3)" fill="none" marker-end="url(#batch-arrow)">
+    <path d="M140 179L88 204V230" />
+    <path d="M224 179L276 204V230" />
+    <path d="M182 68V119" />
+  </g>
+  <g stroke="var(--batch-outline, currentColor)" stroke-width="3" fill="var(--paper, #fbf9f4)">
+    <rect x="104" y="9" width="156" height="58" />
+    <rect x="88" y="120" width="188" height="58" stroke="currentColor" fill="var(--batch-3-fill, var(--paper, #fbf9f4))" />
+    <rect x="10" y="231" width="156" height="58" />
+    <rect x="198" y="231" width="156" height="58" />
+  </g>
+  <g fill="var(--heading, #17253b)">
+    <text x="182" y="46">Батч 4<tspan class="batch-files"> · E</tspan></text>
+    <text x="182" y="157" fill="var(--batch-3-text, var(--heading, #17253b))">Батч 3<tspan class="batch-files"> · C и D</tspan></text>
+    <text x="88" y="268">Батч 1<tspan class="batch-files"> · A</tspan></text>
+    <text x="276" y="268">Батч 2<tspan class="batch-files"> · B</tspan></text>
+  </g>
+</svg>

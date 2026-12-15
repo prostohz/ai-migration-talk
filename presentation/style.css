@@ -1,0 +1,544 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/jetbrains-mono';
+
+:root {
+  --sans: 'Manrope Variable', Arial, sans-serif;
+  --mono: 'JetBrains Mono Variable', monospace;
+  --paper: #fbf9f4;
+  --surface: #f0ede6;
+  --heading: #17253b;
+  --ink: #293648;
+  --muted: #596271;
+  --accent: #922741;
+  --rule: #d7d2c9;
+  --gutter: 56px;
+  --column-gap: 48px;
+  --section-gap: 40px;
+  --title-gap: 24px;
+  --title: 40px;
+  --lead: 32px;
+  --subhead: 26px;
+  --body: 24px;
+  --detail: 21px;
+  --line: 32px;
+  --intro-height: calc(var(--title-gap) + var(--line));
+}
+
+/* Нумерация и типографика */
+.page-number {
+  position: absolute;
+  bottom: 20px;
+  right: var(--gutter);
+  color: var(--muted);
+  font: 450 15px/1 var(--mono);
+  pointer-events: none;
+}
+
+.slidev-layout {
+  padding: 48px var(--gutter);
+  background: var(--paper);
+  color: var(--ink);
+  font: 500 var(--body)/var(--line) var(--sans);
+  letter-spacing: -0.015em;
+}
+
+.slidev-layout :is(h1, h2) {
+  margin: 0 0 var(--title-gap);
+  color: var(--heading);
+  font-size: var(--title);
+  font-weight: 800;
+  line-height: 48px;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.slidev-layout p {
+  margin: 0;
+  line-height: inherit;
+  text-wrap: balance;
+}
+
+.slidev-layout :is(b, strong) {
+  font-weight: 780;
+}
+
+.contract-map strong,
+.comparison strong,
+.strategies strong {
+  display: block;
+  color: var(--accent);
+  font-size: var(--subhead);
+  letter-spacing: -0.02em;
+}
+
+.slidev-layout a {
+  color: var(--accent);
+  border-bottom: 1px solid;
+}
+
+/* Обложка, схемы, спикер и QR-код */
+.slidev-layout.cover h1 {
+  font-size: 88px;
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  margin-bottom: 22px;
+}
+
+.slidev-layout.cover h1 + p {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.36;
+  letter-spacing: -0.025em;
+  opacity: 1;
+}
+
+.deck-graph {
+  margin-top: var(--section-gap);
+}
+
+.deck-graph svg {
+  display: block;
+  width: 100%;
+  color: var(--accent);
+  font-family: var(--sans);
+  font-weight: 750;
+}
+
+.cover .deck-graph {
+  width: 100%;
+  margin: 64px auto 0;
+}
+
+.slidev-layout > .deck-graph + p {
+  margin-top: var(--section-gap);
+}
+
+.graph-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 376px;
+  gap: var(--column-gap);
+  align-items: center;
+  margin-top: 56px;
+}
+
+.graph-pair p + p {
+  margin-top: 24px;
+}
+
+.graph-pair .deck-graph {
+  margin: 0;
+}
+
+.batch-mapping {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: var(--title-gap);
+  text-align: center;
+  color: var(--heading);
+  --group-outline: var(--accent);
+}
+
+.batch-mapping > div + div {
+  border-left: 2px solid var(--rule);
+}
+
+.batch-mapping .deck-graph {
+  width: 300px;
+  margin: 8px auto 0;
+}
+
+.contract-map {
+  --batch-3-fill: none;
+  --batch-3-text: var(--accent);
+  --batch-outline: #a2a9b1;
+  --arrow-width: 4.5;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  column-gap: var(--column-gap);
+  align-items: center;
+  margin-top: var(--section-gap);
+  text-wrap: balance;
+}
+
+.contract-map .deck-graph {
+  grid-row: 1 / 3;
+  margin: 0;
+}
+
+.contract-map .batch-files {
+  display: none;
+}
+
+.contract-map strong {
+  margin-bottom: 8px;
+}
+
+.split {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 350px;
+  gap: var(--column-gap);
+  height: 100%;
+}
+
+.slidev-layout .about-me-role {
+  font-size: var(--lead);
+  line-height: 40px;
+  color: var(--accent);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  margin-bottom: 4px;
+}
+
+.about-me-photo {
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 4px solid var(--accent);
+  padding: 6px;
+  border-radius: 50%;
+}
+
+.slidev-layout .qr {
+  border: 0;
+}
+
+/* Тезисы и сравнения */
+.migration-goal h2 + p {
+  margin: 64px 0 48px;
+  color: var(--heading);
+  font-size: var(--lead);
+  font-weight: 650;
+  line-height: 40px;
+  letter-spacing: -0.025em;
+}
+
+.migration-goal p + p {
+  border-top: 1px solid var(--rule);
+  padding-top: 24px;
+}
+
+/* Сохраняем высоту вводной строки на слайдах без неё. */
+.comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--column-gap);
+  margin-top: var(--title-gap);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h2 + .comparison {
+  margin-top: calc(var(--intro-height) + var(--title-gap));
+}
+
+.comparison strong {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+}
+
+.comparison:has(+ p) {
+  min-height: 192px;
+}
+
+.slidev-layout .comparison + p {
+  border-top: 1px solid var(--rule);
+  padding-top: 24px;
+  margin-top: 16px;
+}
+
+.slidev-layout.type-contracts code {
+  background: none;
+  padding: 0;
+  white-space: nowrap;
+  font: 550 22px/1 var(--mono);
+  letter-spacing: 0;
+  color: var(--heading);
+}
+
+.slidev-layout.type-contracts strong + code {
+  font-size: var(--body);
+}
+
+.contract-example .comparison {
+  margin-top: var(--section-gap);
+}
+
+.slidev-layout.contract-example .comparison > div:last-child code {
+  display: block;
+  font-size: var(--body);
+  line-height: var(--line);
+}
+
+.contract-result {
+  text-align: center;
+  margin: var(--title-gap) 0;
+}
+
+.contract-result svg {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+
+.contract-result strong {
+  margin-right: var(--title-gap);
+}
+
+.contract-result b {
+  color: var(--accent);
+}
+
+.roles p {
+  text-wrap: pretty;
+}
+
+.roles p + p {
+  margin-top: 12px;
+}
+
+/* Финальная проверка */
+.slidev-layout.migration-finish ul {
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.migration-finish li {
+  position: relative;
+  margin: 0 0 12px;
+  padding-left: 40px;
+  line-height: var(--line);
+}
+
+.migration-finish li::before {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 8px;
+  width: 21px;
+  height: 12px;
+  border: solid var(--accent);
+  border-width: 0 0 3px 3px;
+  transform: rotate(-45deg);
+}
+
+.migration-finish .deck-graph {
+  margin-top: 28px;
+}
+
+.migration-finish .bridge-truck {
+  transform: translate(666px, 61px);
+}
+
+/* Балл модели и доля тестов, пройденных в каждой задаче */
+.benchmark {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: var(--column-gap);
+  align-items: center;
+  text-wrap: balance;
+}
+
+.benchmark strong {
+  display: block;
+  font-size: 68px;
+  line-height: 1.1;
+  color: var(--accent);
+  letter-spacing: -0.045em;
+  margin-bottom: 16px;
+}
+
+.cli-scores,
+.benchmark {
+  margin-top: 32px;
+}
+
+:is(.cli-scores, .thresholds) > div {
+  display: grid;
+  grid-template-columns: 86px 1fr 34px;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.cli-scores > div {
+  grid-template-columns: 224px 1fr 86px;
+  padding: 16px 0;
+}
+
+:is(.cli-scores, .thresholds) > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--detail);
+  color: var(--muted);
+}
+
+.cli-scores > div:nth-child(2),
+.thresholds > div:last-child {
+  color: var(--accent);
+  font-weight: 780;
+}
+
+:is(.cli-scores, .thresholds) i {
+  display: block;
+  background: var(--surface);
+  height: 14px;
+}
+
+:is(.cli-scores, .thresholds) i::before {
+  content: '';
+  display: block;
+  width: var(--score, calc(100% * var(--count) / 130));
+  height: 100%;
+  background: currentColor;
+}
+
+:is(.cli-scores, .thresholds) b {
+  text-align: right;
+}
+
+/* Состояние модулей после первого этапа */
+.strategies {
+  margin-top: 48px;
+}
+
+.strategies > div {
+  display: grid;
+  grid-template-columns: 232px 178px 1fr;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 0;
+  text-wrap: balance;
+}
+
+.strategies > div + div {
+  border-top: 1px solid var(--rule);
+}
+
+.strategies strong {
+  margin-bottom: 4px;
+}
+
+.strategies > div > :first-child {
+  color: var(--muted);
+}
+
+.modules {
+  display: flex;
+  gap: 8px;
+}
+
+.modules span {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--accent);
+  background: var(--accent);
+  color: var(--paper);
+  font: 650 var(--detail)/1 var(--mono);
+}
+
+.modules .js {
+  border-color: var(--muted);
+  background: var(--paper);
+  color: var(--muted);
+}
+
+.one-shot-flow {
+  display: grid;
+  grid-template-columns: 1fr 320px 1fr;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  margin: var(--section-gap) 0 var(--title-gap);
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.one-shot-flow .modules {
+  justify-content: center;
+}
+
+.one-shot-flow > :last-child {
+  grid-column: 3;
+}
+
+.one-shot-flow strong {
+  text-box: trim-both cap alphabetic;
+  margin-bottom: 8px;
+}
+
+.one-shot-flow strong,
+.one-shot-flow svg {
+  display: block;
+  color: var(--accent);
+}
+
+/* Таблицы с общей шириной столбца для подписей */
+.slidev-layout.outline-table table {
+  width: 100%;
+  table-layout: fixed;
+  font-size: var(--body);
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+  margin: 16px 0 24px;
+}
+
+.slidev-layout.outline-table h2 + table {
+  margin-top: var(--intro-height);
+}
+
+.outline-table thead {
+  display: none;
+}
+
+.slidev-layout.outline-table td {
+  height: 76px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+  text-wrap: balance;
+}
+
+.slidev-layout.outline-table td:first-child {
+  white-space: nowrap;
+  width: 264px;
+  padding-right: 24px;
+}
+
+.outline-table td:first-child strong:has(+ br) {
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.slidev-layout td strong {
+  color: var(--accent);
+}
+
+/* План доклада */
+.slidev-layout.agenda ul {
+  margin: 48px 0 0;
+  padding-left: 1em;
+  font-size: 28px;
+  line-height: 40px;
+  letter-spacing: -0.025em;
+  list-style: disc outside;
+}
+
+.slidev-layout.agenda li {
+  margin: 0;
+  padding: 12px 0 12px 8px;
+  color: var(--heading);
+  font-weight: 650;
+  line-height: inherit;
+}
+
+.slidev-layout.agenda li::marker {
+  color: var(--accent);
+}

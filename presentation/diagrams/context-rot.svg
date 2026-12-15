@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 320" color="#922741" font-size="22" role="img" aria-label="При заполнении окна обсуждением проекта на 0, 25 и 50 процентов доля успешных запусков Claude Opus 5 составила 50, 42,5 и 39,8 процента, а GPT-5.6 Sol — 34,7, 26 и 26 процентов.">
+  <g fill="var(--muted, #596271)" font-size="20" font-weight="550">
+    <text y="17">Доля успешных запусков</text>
+    <text y="312">Доля окна, занятая обсуждением проекта до начала задачи</text>
+  </g>
+  <path d="M68 68H648M68 128H648M68 188H648M68 248H648" stroke="var(--rule, #d7d2c9)" stroke-width="1.5"/>
+  <g fill="var(--muted, #596271)" font-size="19" font-weight="500">
+    <g text-anchor="end">
+      <text x="50" y="75">50%</text>
+      <text x="50" y="135">40%</text>
+      <text x="50" y="195">30%</text>
+      <text x="50" y="255">20%</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="112" y="277">0%</text>
+      <text x="360" y="277">25%</text>
+      <text x="608" y="277">50%</text>
+    </g>
+  </g>
+  <!-- Related Context, 0 / 250k / 500k tokens. y = 248 - 6 × (pass rate in percent - 20). -->
+  <g fill="currentColor">
+    <path d="M112 68L360 113L608 129.2" fill="none" stroke="currentColor" stroke-width="4"/>
+    <circle cx="112" cy="68" r="7"/>
+    <circle cx="360" cy="113" r="7"/>
+    <circle cx="608" cy="129.2" r="7"/>
+    <g text-anchor="middle">
+      <text x="112" y="50">50%</text>
+      <text x="360" y="95">42,5%</text>
+      <text x="608" y="111">39,8%</text>
+    </g>
+    <text x="666" y="137" font-size="24">Claude Opus 5</text>
+  </g>
+  <g fill="var(--heading, #17253b)">
+    <path d="M112 159.8L360 212H608" fill="none" stroke="var(--heading, #17253b)" stroke-width="4"/>
+    <rect x="105" y="152.8" width="14" height="14"/>
+    <rect x="353" y="205" width="14" height="14"/>
+    <rect x="601" y="205" width="14" height="14"/>
+    <g text-anchor="middle" paint-order="stroke" stroke="var(--paper, #fbf9f4)" stroke-width="5">
+      <text x="112" y="191">34,7%</text>
+      <text x="360" y="242">26%</text>
+      <text x="608" y="242">26%</text>
+    </g>
+    <text x="666" y="220" font-size="24">GPT-5.6 Sol</text>
+  </g>
+</svg>
